@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvP Event UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" style="display: none;">
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <div class="team team1">
+                <span id="t1-name">Team 1</span>
+                <span id="t1-score">0</span>
+            </div>
+            <div class="vs">VS</div>
+            <div class="team team2">
+                <span id="t2-score">0</span>
+                <span id="t2-name">Team 2</span>
+            </div>
+        </div>
+
+        <!-- Countdown Overlay -->
+        <div id="countdown-overlay" class="countdown-overlay" style="display: none;">
+            <div id="countdown-number">3</div>
+        </div>
+
+        <!-- Kill Feed -->
+        <div id="killfeed" class="killfeed"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
